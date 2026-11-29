@@ -212,17 +212,12 @@
     "BaaRai/ARTEX": "2026-11-27",
     "getmaxun/maxun": "2026-11-28",
     "mobile-next/mobile-mcp": "2026-11-28",
-    "yousifamanuel/terraink": "2026-11-28"
+    "yousifamanuel/terraink": "2026-11-28",
+    "JannisX11/blockbench": "2026-11-29",
+    "2noise/ChatTTS": "2026-11-29",
+    "Ranchero-Software/NetNewsWire": "2026-11-29"
   },
   "recent": [
-    {
-      "date": "2026-11-23",
-      "families": [
-        "桌面系统",
-        "命令行",
-        "影音图片"
-      ]
-    },
     {
       "date": "2026-11-24",
       "families": [
@@ -261,6 +256,14 @@
         "效率工具",
         "手机浏览器",
         "桌面系统"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "families": [
+        "游戏",
+        "AI",
+        "效率工具"
       ]
     }
   ]
