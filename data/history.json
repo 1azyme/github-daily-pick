@@ -221,17 +221,12 @@
     "FreeTubeApp/FreeTube": "2026-11-30",
     "1jehuang/jcode": "2026-12-02",
     "wailsapp/wails": "2026-12-02",
-    "deusyu/translate-book": "2026-12-02"
+    "deusyu/translate-book": "2026-12-02",
+    "unclecode/crawl4ai": "2026-12-03",
+    "hoothin/UserScripts": "2026-12-03",
+    "louis-e/arnis": "2026-12-03"
   },
   "recent": [
-    {
-      "date": "2026-11-26",
-      "families": [
-        "AI",
-        "自建家庭",
-        "其他"
-      ]
-    },
     {
       "date": "2026-11-27",
       "families": [
@@ -270,6 +265,14 @@
         "命令行",
         "桌面系统",
         "下载实用"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "families": [
+        "AI",
+        "手机浏览器",
+        "游戏"
       ]
     }
   ]
