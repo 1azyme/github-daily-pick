@@ -227,17 +227,12 @@
     "louis-e/arnis": "2026-12-03",
     "alchaincyf/huashu-art-motion": "2026-12-04",
     "tw93/Mole": "2026-12-04",
-    "google-labs-code/stitch-skills": "2026-12-04"
+    "google-labs-code/stitch-skills": "2026-12-04",
+    "thesysdev/openui": "2026-12-05",
+    "wagoodman/dive": "2026-12-05",
+    "chatwoot/chatwoot": "2026-12-05"
   },
   "recent": [
-    {
-      "date": "2026-11-28",
-      "families": [
-        "效率工具",
-        "手机浏览器",
-        "桌面系统"
-      ]
-    },
     {
       "date": "2026-11-29",
       "families": [
@@ -276,6 +271,14 @@
         "视觉创意",
         "桌面系统",
         "其他"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "families": [
+        "AI",
+        "命令行",
+        "自建家庭"
       ]
     }
   ]
