@@ -230,17 +230,12 @@
     "google-labs-code/stitch-skills": "2026-12-04",
     "thesysdev/openui": "2026-12-05",
     "wagoodman/dive": "2026-12-05",
-    "chatwoot/chatwoot": "2026-12-05"
+    "chatwoot/chatwoot": "2026-12-05",
+    "jundot/omlx": "2026-12-06",
+    "kajisho5/ffmpeg-skill": "2026-12-06",
+    "angristan/openvpn-install": "2026-12-06"
   },
   "recent": [
-    {
-      "date": "2026-11-29",
-      "families": [
-        "游戏",
-        "AI",
-        "效率工具"
-      ]
-    },
     {
       "date": "2026-11-30",
       "families": [
@@ -279,6 +274,14 @@
         "AI",
         "命令行",
         "自建家庭"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "families": [
+        "AI",
+        "影音图片",
+        "网络隐私"
       ]
     }
   ]
