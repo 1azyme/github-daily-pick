@@ -236,17 +236,12 @@
     "angristan/openvpn-install": "2026-12-06",
     "getpaseo/paseo": "2026-12-07",
     "BitterSecurity/Decepticon": "2026-12-07",
-    "melonjs/melonJS": "2026-12-07"
+    "melonjs/melonJS": "2026-12-07",
+    "gethomepage/homepage": "2026-12-08",
+    "asgeirtj/system_prompts_leaks": "2026-12-08",
+    "Tianyu199509/DeskBox": "2026-12-08"
   },
   "recent": [
-    {
-      "date": "2026-12-02",
-      "families": [
-        "命令行",
-        "桌面系统",
-        "下载实用"
-      ]
-    },
     {
       "date": "2026-12-03",
       "families": [
@@ -285,6 +280,14 @@
         "桌面系统",
         "AI",
         "视觉创意"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "families": [
+        "自建家庭",
+        "AI",
+        "效率工具"
       ]
     }
   ]
