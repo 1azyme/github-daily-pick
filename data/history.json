@@ -239,17 +239,12 @@
     "melonjs/melonJS": "2026-12-07",
     "gethomepage/homepage": "2026-12-08",
     "asgeirtj/system_prompts_leaks": "2026-12-08",
-    "Tianyu199509/DeskBox": "2026-12-08"
+    "Tianyu199509/DeskBox": "2026-12-08",
+    "PurpleDoubleD/locally-uncensored": "2026-12-09",
+    "mksglu/context-mode": "2026-12-09",
+    "aliasvault/aliasvault": "2026-12-09"
   },
   "recent": [
-    {
-      "date": "2026-12-03",
-      "families": [
-        "AI",
-        "手机浏览器",
-        "游戏"
-      ]
-    },
     {
       "date": "2026-12-04",
       "families": [
@@ -288,6 +283,14 @@
         "自建家庭",
         "AI",
         "效率工具"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "families": [
+        "AI",
+        "其他",
+        "手机浏览器"
       ]
     }
   ]
