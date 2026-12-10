@@ -242,17 +242,12 @@
     "Tianyu199509/DeskBox": "2026-12-08",
     "PurpleDoubleD/locally-uncensored": "2026-12-09",
     "mksglu/context-mode": "2026-12-09",
-    "aliasvault/aliasvault": "2026-12-09"
+    "aliasvault/aliasvault": "2026-12-09",
+    "ersinkoc/phonebox": "2026-12-10",
+    "ArthurSonzogni/FTXUI": "2026-12-10",
+    "googleworkspace/cli": "2026-12-10"
   },
   "recent": [
-    {
-      "date": "2026-12-04",
-      "families": [
-        "视觉创意",
-        "桌面系统",
-        "其他"
-      ]
-    },
     {
       "date": "2026-12-05",
       "families": [
@@ -291,6 +286,14 @@
         "AI",
         "其他",
         "手机浏览器"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "families": [
+        "桌面系统",
+        "命令行",
+        "效率工具"
       ]
     }
   ]
