@@ -248,17 +248,12 @@
     "googleworkspace/cli": "2026-12-10",
     "jacomyal/sigma.js": "2026-12-11",
     "langbot-app/LangBot": "2026-12-11",
-    "storytold/filmcraft": "2026-12-11"
+    "storytold/filmcraft": "2026-12-11",
+    "vivizzz007/vivi-music": "2026-12-12",
+    "bblanchon/ArduinoJson": "2026-12-12",
+    "koala73/worldmonitor": "2026-12-12"
   },
   "recent": [
-    {
-      "date": "2026-12-06",
-      "families": [
-        "AI",
-        "影音图片",
-        "网络隐私"
-      ]
-    },
     {
       "date": "2026-12-07",
       "families": [
@@ -297,6 +292,14 @@
         "视觉创意",
         "AI",
         "影音图片"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "families": [
+        "手机浏览器",
+        "自建家庭",
+        "AI"
       ]
     }
   ]
