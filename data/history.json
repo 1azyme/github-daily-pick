@@ -251,17 +251,12 @@
     "storytold/filmcraft": "2026-12-11",
     "vivizzz007/vivi-music": "2026-12-12",
     "bblanchon/ArduinoJson": "2026-12-12",
-    "koala73/worldmonitor": "2026-12-12"
+    "koala73/worldmonitor": "2026-12-12",
+    "l0ng-ai/openidea": "2026-12-13",
+    "FreshRSS/FreshRSS": "2026-12-13",
+    "cloudflare/security-audit-skill": "2026-12-13"
   },
   "recent": [
-    {
-      "date": "2026-12-07",
-      "families": [
-        "桌面系统",
-        "AI",
-        "视觉创意"
-      ]
-    },
     {
       "date": "2026-12-08",
       "families": [
@@ -300,6 +295,14 @@
         "手机浏览器",
         "自建家庭",
         "AI"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "families": [
+        "桌面系统",
+        "效率工具",
+        "其他"
       ]
     }
   ]
