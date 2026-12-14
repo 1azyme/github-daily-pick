@@ -254,17 +254,12 @@
     "koala73/worldmonitor": "2026-12-12",
     "l0ng-ai/openidea": "2026-12-13",
     "FreshRSS/FreshRSS": "2026-12-13",
-    "cloudflare/security-audit-skill": "2026-12-13"
+    "cloudflare/security-audit-skill": "2026-12-13",
+    "horizon-rust/horizon": "2026-12-14",
+    "guohuiyuan/go-music-dl": "2026-12-14",
+    "Osmantic/ODS": "2026-12-14"
   },
   "recent": [
-    {
-      "date": "2026-12-08",
-      "families": [
-        "自建家庭",
-        "AI",
-        "效率工具"
-      ]
-    },
     {
       "date": "2026-12-09",
       "families": [
@@ -303,6 +298,14 @@
         "桌面系统",
         "效率工具",
         "其他"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "families": [
+        "游戏",
+        "命令行",
+        "AI"
       ]
     }
   ]
