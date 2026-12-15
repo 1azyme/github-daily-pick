@@ -257,17 +257,12 @@
     "cloudflare/security-audit-skill": "2026-12-13",
     "horizon-rust/horizon": "2026-12-14",
     "guohuiyuan/go-music-dl": "2026-12-14",
-    "Osmantic/ODS": "2026-12-14"
+    "Osmantic/ODS": "2026-12-14",
+    "ellite/Wallos": "2026-12-16",
+    "gelenmedya/rustyfiles": "2026-12-16",
+    "drduh/macOS-Security-and-Privacy-Guide": "2026-12-16"
   },
   "recent": [
-    {
-      "date": "2026-12-09",
-      "families": [
-        "AI",
-        "其他",
-        "手机浏览器"
-      ]
-    },
     {
       "date": "2026-12-10",
       "families": [
@@ -306,6 +301,14 @@
         "游戏",
         "命令行",
         "AI"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "families": [
+        "自建家庭",
+        "桌面系统",
+        "网络隐私"
       ]
     }
   ]
