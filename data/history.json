@@ -266,17 +266,12 @@
     "refined-github/refined-github": "2026-12-16",
     "walidboulanouar/freefall": "2026-12-17",
     "shanraisshan/claude-code-best-practice": "2026-12-17",
-    "gamosoft/NoteDiscovery": "2026-12-17"
+    "gamosoft/NoteDiscovery": "2026-12-17",
+    "denizsafak/abogen": "2026-12-18",
+    "realidkroo/Mochy-Music": "2026-12-18",
+    "commaai/openpilot": "2026-12-18"
   },
   "recent": [
-    {
-      "date": "2026-12-12",
-      "families": [
-        "手机浏览器",
-        "自建家庭",
-        "AI"
-      ]
-    },
     {
       "date": "2026-12-13",
       "families": [
@@ -315,6 +310,14 @@
         "桌面系统",
         "AI",
         "效率工具"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "families": [
+        "AI",
+        "影音图片",
+        "其他"
       ]
     }
   ]
