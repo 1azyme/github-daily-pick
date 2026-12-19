@@ -269,17 +269,12 @@
     "gamosoft/NoteDiscovery": "2026-12-17",
     "denizsafak/abogen": "2026-12-18",
     "realidkroo/Mochy-Music": "2026-12-18",
-    "commaai/openpilot": "2026-12-18"
+    "commaai/openpilot": "2026-12-18",
+    "tiann/iDroid": "2026-12-19",
+    "Ebony-Vinyl/dsh-our-free-model": "2026-12-19",
+    "elysia395/dsh-wallpaper-engine": "2026-12-19"
   },
   "recent": [
-    {
-      "date": "2026-12-13",
-      "families": [
-        "桌面系统",
-        "效率工具",
-        "其他"
-      ]
-    },
     {
       "date": "2026-12-14",
       "families": [
@@ -318,6 +313,14 @@
         "AI",
         "影音图片",
         "其他"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "families": [
+        "手机浏览器",
+        "AI",
+        "视觉创意"
       ]
     }
   ]
