@@ -272,17 +272,12 @@
     "commaai/openpilot": "2026-12-18",
     "tiann/iDroid": "2026-12-19",
     "Ebony-Vinyl/dsh-our-free-model": "2026-12-19",
-    "elysia395/dsh-wallpaper-engine": "2026-12-19"
+    "elysia395/dsh-wallpaper-engine": "2026-12-19",
+    "nexu-io/openmotion": "2026-12-20",
+    "plausible/analytics": "2026-12-20",
+    "libracoder/kiri": "2026-12-20"
   },
   "recent": [
-    {
-      "date": "2026-12-14",
-      "families": [
-        "游戏",
-        "命令行",
-        "AI"
-      ]
-    },
     {
       "date": "2026-12-16",
       "families": [
@@ -321,6 +316,14 @@
         "手机浏览器",
         "AI",
         "视觉创意"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "families": [
+        "AI",
+        "自建家庭",
+        "桌面系统"
       ]
     }
   ]
