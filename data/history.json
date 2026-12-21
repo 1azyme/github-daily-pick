@@ -275,17 +275,12 @@
     "elysia395/dsh-wallpaper-engine": "2026-12-19",
     "nexu-io/openmotion": "2026-12-20",
     "plausible/analytics": "2026-12-20",
-    "libracoder/kiri": "2026-12-20"
+    "libracoder/kiri": "2026-12-20",
+    "mvdctop/Movie_Data_Capture": "2026-12-21",
+    "ccch1mneyyy/dsh-Go": "2026-12-21",
+    "erkamyaman/rust-anything": "2026-12-21"
   },
   "recent": [
-    {
-      "date": "2026-12-16",
-      "families": [
-        "自建家庭",
-        "桌面系统",
-        "网络隐私"
-      ]
-    },
     {
       "date": "2026-12-16",
       "families": [
@@ -324,6 +319,14 @@
         "AI",
         "自建家庭",
         "桌面系统"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "families": [
+        "自建家庭",
+        "AI",
+        "命令行"
       ]
     }
   ]
