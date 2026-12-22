@@ -278,17 +278,12 @@
     "libracoder/kiri": "2026-12-20",
     "mvdctop/Movie_Data_Capture": "2026-12-21",
     "ccch1mneyyy/dsh-Go": "2026-12-21",
-    "erkamyaman/rust-anything": "2026-12-21"
+    "erkamyaman/rust-anything": "2026-12-21",
+    "HKUDS/Vibe-Trading": "2026-12-22",
+    "miraclx/freyr-js": "2026-12-22",
+    "scenario-labs/skills": "2026-12-22"
   },
   "recent": [
-    {
-      "date": "2026-12-16",
-      "families": [
-        "AI",
-        "视觉创意",
-        "手机浏览器"
-      ]
-    },
     {
       "date": "2026-12-17",
       "families": [
@@ -327,6 +322,14 @@
         "自建家庭",
         "AI",
         "命令行"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "families": [
+        "AI",
+        "影音图片",
+        "游戏"
       ]
     }
   ]
