@@ -290,17 +290,12 @@
     "solidjs/solid": "2026-12-24",
     "pingdotgg/t3code": "2026-12-25",
     "LewisOrton/tailremote": "2026-12-25",
-    "PimpinPumpkin/Vela": "2026-12-25"
+    "PimpinPumpkin/Vela": "2026-12-25",
+    "Raphire/Win11Debloat": "2026-12-26",
+    "Kuberwastaken/claurst": "2026-12-26",
+    "alibaba/open-code-review": "2026-12-26"
   },
   "recent": [
-    {
-      "date": "2026-12-20",
-      "families": [
-        "AI",
-        "自建家庭",
-        "桌面系统"
-      ]
-    },
     {
       "date": "2026-12-21",
       "families": [
@@ -339,6 +334,14 @@
         "AI",
         "桌面系统",
         "手机浏览器"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "families": [
+        "桌面系统",
+        "命令行",
+        "AI"
       ]
     }
   ]
