@@ -293,17 +293,12 @@
     "PimpinPumpkin/Vela": "2026-12-25",
     "Raphire/Win11Debloat": "2026-12-26",
     "Kuberwastaken/claurst": "2026-12-26",
-    "alibaba/open-code-review": "2026-12-26"
+    "alibaba/open-code-review": "2026-12-26",
+    "rany2/edge-tts": "2026-12-27",
+    "akfamily/akshare": "2026-12-27",
+    "evancohen/smart-mirror": "2026-12-27"
   },
   "recent": [
-    {
-      "date": "2026-12-21",
-      "families": [
-        "自建家庭",
-        "AI",
-        "命令行"
-      ]
-    },
     {
       "date": "2026-12-22",
       "families": [
@@ -342,6 +337,14 @@
         "桌面系统",
         "命令行",
         "AI"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "families": [
+        "AI",
+        "生活数据",
+        "自建家庭"
       ]
     }
   ]
