@@ -296,17 +296,12 @@
     "alibaba/open-code-review": "2026-12-26",
     "rany2/edge-tts": "2026-12-27",
     "akfamily/akshare": "2026-12-27",
-    "evancohen/smart-mirror": "2026-12-27"
+    "evancohen/smart-mirror": "2026-12-27",
+    "mg-chao/snow-shot": "2026-12-28",
+    "Thysrael/Horizon": "2026-12-28",
+    "tabler/tabler-icons": "2026-12-28"
   },
   "recent": [
-    {
-      "date": "2026-12-22",
-      "families": [
-        "AI",
-        "影音图片",
-        "游戏"
-      ]
-    },
     {
       "date": "2026-12-23",
       "families": [
@@ -345,6 +340,14 @@
         "AI",
         "生活数据",
         "自建家庭"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "families": [
+        "桌面系统",
+        "AI",
+        "视觉创意"
       ]
     }
   ]
