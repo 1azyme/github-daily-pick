@@ -299,17 +299,12 @@
     "evancohen/smart-mirror": "2026-12-27",
     "mg-chao/snow-shot": "2026-12-28",
     "Thysrael/Horizon": "2026-12-28",
-    "tabler/tabler-icons": "2026-12-28"
+    "tabler/tabler-icons": "2026-12-28",
+    "RoutineMiku/apkstart": "2026-12-29",
+    "QwenAudio/CosyVoice": "2026-12-29",
+    "hagezi/dns-blocklists": "2026-12-29"
   },
   "recent": [
-    {
-      "date": "2026-12-23",
-      "families": [
-        "视觉创意",
-        "桌面系统",
-        "AI"
-      ]
-    },
     {
       "date": "2026-12-24",
       "families": [
@@ -348,6 +343,14 @@
         "桌面系统",
         "AI",
         "视觉创意"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "families": [
+        "桌面系统",
+        "AI",
+        "网络隐私"
       ]
     }
   ]
