@@ -302,17 +302,12 @@
     "tabler/tabler-icons": "2026-12-28",
     "RoutineMiku/apkstart": "2026-12-29",
     "QwenAudio/CosyVoice": "2026-12-29",
-    "hagezi/dns-blocklists": "2026-12-29"
+    "hagezi/dns-blocklists": "2026-12-29",
+    "shinyobjectz/raea": "2026-12-30",
+    "babysor/UniversalThroat": "2026-12-30",
+    "Null9797/halo-tv": "2026-12-30"
   },
   "recent": [
-    {
-      "date": "2026-12-24",
-      "families": [
-        "桌面系统",
-        "AI",
-        "其他"
-      ]
-    },
     {
       "date": "2026-12-25",
       "families": [
@@ -351,6 +346,14 @@
         "桌面系统",
         "AI",
         "网络隐私"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "families": [
+        "桌面系统",
+        "AI",
+        "效率工具"
       ]
     }
   ]
