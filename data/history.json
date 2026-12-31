@@ -305,17 +305,12 @@
     "hagezi/dns-blocklists": "2026-12-29",
     "shinyobjectz/raea": "2026-12-30",
     "babysor/UniversalThroat": "2026-12-30",
-    "Null9797/halo-tv": "2026-12-30"
+    "Null9797/halo-tv": "2026-12-30",
+    "Textualize/rich": "2026-12-31",
+    "obsidianmd/obsidian-clipper": "2026-12-31",
+    "coreyhaines31/marketingskills": "2026-12-31"
   },
   "recent": [
-    {
-      "date": "2026-12-25",
-      "families": [
-        "AI",
-        "桌面系统",
-        "手机浏览器"
-      ]
-    },
     {
       "date": "2026-12-26",
       "families": [
@@ -354,6 +349,14 @@
         "桌面系统",
         "AI",
         "效率工具"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "families": [
+        "命令行",
+        "手机浏览器",
+        "其他"
       ]
     }
   ]
