@@ -308,17 +308,12 @@
     "Null9797/halo-tv": "2026-12-30",
     "Textualize/rich": "2026-12-31",
     "obsidianmd/obsidian-clipper": "2026-12-31",
-    "coreyhaines31/marketingskills": "2026-12-31"
+    "coreyhaines31/marketingskills": "2026-12-31",
+    "mayswind/ezbookkeeping": "2027-01-01",
+    "copy/v86": "2027-01-01",
+    "soxoj/maigret": "2027-01-01"
   },
   "recent": [
-    {
-      "date": "2026-12-26",
-      "families": [
-        "桌面系统",
-        "命令行",
-        "AI"
-      ]
-    },
     {
       "date": "2026-12-27",
       "families": [
@@ -357,6 +352,14 @@
         "命令行",
         "手机浏览器",
         "其他"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "families": [
+        "自建家庭",
+        "游戏",
+        "命令行"
       ]
     }
   ]
