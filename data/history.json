@@ -311,17 +311,12 @@
     "coreyhaines31/marketingskills": "2026-12-31",
     "mayswind/ezbookkeeping": "2027-01-01",
     "copy/v86": "2027-01-01",
-    "soxoj/maigret": "2027-01-01"
+    "soxoj/maigret": "2027-01-01",
+    "t8y2/motty": "2027-01-02",
+    "Fincept-Corporation/FinceptTerminal": "2027-01-02",
+    "Ray-lea/Argus": "2027-01-02"
   },
   "recent": [
-    {
-      "date": "2026-12-27",
-      "families": [
-        "AI",
-        "生活数据",
-        "自建家庭"
-      ]
-    },
     {
       "date": "2026-12-28",
       "families": [
@@ -360,6 +355,14 @@
         "自建家庭",
         "游戏",
         "命令行"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "families": [
+        "自建家庭",
+        "AI",
+        "桌面系统"
       ]
     }
   ]
